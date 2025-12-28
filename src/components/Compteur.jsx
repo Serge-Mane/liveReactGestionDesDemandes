@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Button from "./Button";
 
 export default function Compteur(props) {
   const {initial}=props;
@@ -14,10 +15,12 @@ export default function Compteur(props) {
      setValue(value - 1);
   }
   return (
-    <div>
-        <p>Valeur:{value}</p>
-        <button type="button" onClick={increment}>+</button>
-        <button type="button" onClick={()=>decrement()}>-</button>
+    <div className="text-3xl font-bold my-6">
+        <p>Valeur:  {value}</p>
+        <p>
+          <Button type="INCREMENT" label="+" action={increment}/>
+          <Button type="DECREMENT" label="-" action={decrement}/>
+        </p>
     </div>
   )
 }
