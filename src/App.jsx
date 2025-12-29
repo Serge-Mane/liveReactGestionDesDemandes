@@ -1,15 +1,14 @@
+import { Outlet } from "react-router-dom";
 import Compteur from "./components/Compteur";
+import Home from "./pages/home/Home";
+import Entete from "./entete/Entete";
 
 function App() {
   return(
-    <div className="container mx-auto">
-    <Compteur initial={0}/>
-    <Compteur initial={1}/>
-    <Compteur initial={2}/>
-    <Compteur initial={3}/>
-    <Compteur initial={4}/>
-    <Compteur initial={5}/>
-    </div>
+    <main className="container mx-auto">
+      <Entete/>
+      <Outlet />
+    </main>
   );
 }
 
